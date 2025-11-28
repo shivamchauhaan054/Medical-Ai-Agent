@@ -44,47 +44,6 @@ __________________________________________
 - Error handling and recovery
 - Session management
 
-## Installation
-
-1. Clone the repository:
-```bash
-git clone https://github.com/MahmoudRabea13/MediSuite-Ai-Agent.git
-cd MediSuite-Ai-Agent
-```
-
-2. Install required dependencies:
-```bash
-pip install -r requirements.txt
-```
-
-3. Install system dependencies:
-- Tesseract OCR ([Download](https://github.com/UB-Mannheim/tesseract/wiki))
-- Poppler ([Download](https://blog.alivate.com.au/poppler-windows/))
-
-4. Configure paths in `Agent.py`:
-```python
-pytesseract.pytesseract.tesseract_cmd = r'C:\Program Files\Tesseract-OCR\tesseract.exe'
-POPPLER_PATH = r'C:\Program Files\poppler-24.08.0\Library\bin'
-```
-
-## Usage
-
-1. Start the application:
-```bash
-python app.py
-```
-
-2. Choose your preferred interaction mode:
-- Guided mode (step-by-step)
-- Summary mode (all information at once)
-- Document upload mode (PDF/JPG)
-
-3. Follow the assistant's prompts to:
-- Enter patient information
-- Provide clinical notes
-- Confirm suggested codes
-- Generate and review claim forms
-
 ## Use Cases
 
 1. **New Patient Coding**
